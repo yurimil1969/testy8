@@ -1,2 +1,3 @@
 planimetria|Planimetria
 pitagoras|Twierdzenie Pitagorasa
+procenty|Procenty, lokaty, VAT i inne podatki
