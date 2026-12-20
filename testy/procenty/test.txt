@@ -1,0 +1,870 @@
+@ZADANIE ABCD
+@WERSJA 1
+W zawodach wystartowało 60 osób. Do finału awansowało 15% uczestników. Ile osób awansowało do finału?
+A: 9
+B: 18
+C: 12
+D: 51
+POPRAWNA: A
+@KONIEC
+@WERSJA 2
+W zawodach wystartowało 80 osób. Do finału awansowało 25% uczestników. Ile osób awansowało do finału?
+A: 40
+B: 23
+C: 20
+D: 60
+POPRAWNA: C
+@KONIEC
+@WERSJA 3
+W zawodach wystartowało 100 osób. Do finału awansowało 35% uczestników. Ile osób awansowało do finału?
+A: 70
+B: 38
+C: 35
+D: 65
+POPRAWNA: C
+@KONIEC
+@WERSJA 4
+W zawodach wystartowało 120 osób. Do finału awansowało 20% uczestników. Ile osób awansowało do finału?
+A: 96
+B: 24
+C: 48
+D: 27
+POPRAWNA: B
+@KONIEC
+@WERSJA 5
+W zawodach wystartowało 140 osób. Do finału awansowało 45% uczestników. Ile osób awansowało do finału?
+A: 126
+B: 63
+C: 66
+D: 77
+POPRAWNA: B
+@KONIEC
+@WERSJA 6
+W zawodach wystartowało 160 osób. Do finału awansowało 30% uczestników. Ile osób awansowało do finału?
+A: 96
+B: 51
+C: 112
+D: 48
+POPRAWNA: D
+@KONIEC
+@WERSJA 7
+W zawodach wystartowało 180 osób. Do finału awansowało 55% uczestników. Ile osób awansowało do finału?
+A: 99
+B: 102
+C: 81
+D: 198
+POPRAWNA: A
+@KONIEC
+@WERSJA 8
+W zawodach wystartowało 200 osób. Do finału awansowało 40% uczestników. Ile osób awansowało do finału?
+A: 160
+B: 83
+C: 120
+D: 80
+POPRAWNA: D
+@KONIEC
+@WERSJA 9
+W zawodach wystartowało 220 osób. Do finału awansowało 65% uczestników. Ile osób awansowało do finału?
+A: 286
+B: 77
+C: 146
+D: 143
+POPRAWNA: D
+@KONIEC
+@WERSJA 10
+W zawodach wystartowało 240 osób. Do finału awansowało 60% uczestników. Ile osób awansowało do finału?
+A: 147
+B: 96
+C: 144
+D: 288
+POPRAWNA: C
+@KONIEC
+@KONIEC_ZADANIA
+@ZADANIE ABCD
+@WERSJA 1
+Po obniżce o 10% plecak kosztuje 135 zł. Ile kosztował przed obniżką?
+A: 150 zł
+B: 140 zł
+C: 145 zł
+D: 135 zł
+POPRAWNA: A
+@KONIEC
+@WERSJA 2
+Po obniżce o 20% plecak kosztuje 160 zł. Ile kosztował przed obniżką?
+A: 200 zł
+B: 180 zł
+C: 160 zł
+D: 165 zł
+POPRAWNA: A
+@KONIEC
+@WERSJA 3
+Po obniżce o 30% plecak kosztuje 175 zł. Ile kosztował przed obniżką?
+A: 175 zł
+B: 205 zł
+C: 250 zł
+D: 180 zł
+POPRAWNA: C
+@KONIEC
+@WERSJA 4
+Po obniżce o 40% plecak kosztuje 180 zł. Ile kosztował przed obniżką?
+A: 220 zł
+B: 180 zł
+C: 300 zł
+D: 185 zł
+POPRAWNA: C
+@KONIEC
+@WERSJA 5
+Po obniżce o 10% plecak kosztuje 315 zł. Ile kosztował przed obniżką?
+A: 325 zł
+B: 315 zł
+C: 350 zł
+D: 320 zł
+POPRAWNA: C
+@KONIEC
+@WERSJA 6
+Po obniżce o 20% plecak kosztuje 320 zł. Ile kosztował przed obniżką?
+A: 325 zł
+B: 320 zł
+C: 340 zł
+D: 400 zł
+POPRAWNA: D
+@KONIEC
+@WERSJA 7
+Po obniżce o 30% plecak kosztuje 315 zł. Ile kosztował przed obniżką?
+A: 315 zł
+B: 345 zł
+C: 320 zł
+D: 450 zł
+POPRAWNA: D
+@KONIEC
+@WERSJA 8
+Po obniżce o 40% plecak kosztuje 300 zł. Ile kosztował przed obniżką?
+A: 300 zł
+B: 305 zł
+C: 340 zł
+D: 500 zł
+POPRAWNA: D
+@KONIEC
+@WERSJA 9
+Po obniżce o 10% plecak kosztuje 495 zł. Ile kosztował przed obniżką?
+A: 495 zł
+B: 500 zł
+C: 505 zł
+D: 550 zł
+POPRAWNA: D
+@KONIEC
+@WERSJA 10
+Po obniżce o 20% plecak kosztuje 480 zł. Ile kosztował przed obniżką?
+A: 480 zł
+B: 600 zł
+C: 485 zł
+D: 500 zł
+POPRAWNA: B
+@KONIEC
+@KONIEC_ZADANIA
+@ZADANIE ABCD
+@WERSJA 1
+Na lokatę wpłacono 3000 zł. Oprocentowanie wynosi 3% w skali roku. Bank nalicza odsetki proporcjonalnie do liczby miesięcy, jednorazowo na koniec lokaty. Ile wyniosą odsetki za 6 mies. przed potrąceniem podatku?
+A: 3045 zł
+B: 45 zł
+C: 90 zł
+D: 22 zł
+POPRAWNA: B
+@KONIEC
+@WERSJA 2
+Na lokatę wpłacono 4000 zł. Oprocentowanie wynosi 4% w skali roku. Bank nalicza odsetki proporcjonalnie do liczby miesięcy, jednorazowo na koniec lokaty. Ile wyniosą odsetki za 3 mies. przed potrąceniem podatku?
+A: 80 zł
+B: 160 zł
+C: 4040 zł
+D: 40 zł
+POPRAWNA: D
+@KONIEC
+@WERSJA 3
+Na lokatę wpłacono 5000 zł. Oprocentowanie wynosi 5% w skali roku. Bank nalicza odsetki proporcjonalnie do liczby miesięcy, jednorazowo na koniec lokaty. Ile wyniosą odsetki za 9 mies. przed potrąceniem podatku?
+A: 187 zł
+B: 250 zł
+C: 374 zł
+D: 5187 zł
+POPRAWNA: A
+@KONIEC
+@WERSJA 4
+Na lokatę wpłacono 6000 zł. Oprocentowanie wynosi 6% w skali roku. Bank nalicza odsetki proporcjonalnie do liczby miesięcy, jednorazowo na koniec lokaty. Ile wyniosą odsetki za 6 mies. przed potrąceniem podatku?
+A: 6180 zł
+B: 90 zł
+C: 360 zł
+D: 180 zł
+POPRAWNA: D
+@KONIEC
+@WERSJA 5
+Na lokatę wpłacono 7000 zł. Oprocentowanie wynosi 7% w skali roku. Bank nalicza odsetki proporcjonalnie do liczby miesięcy, jednorazowo na koniec lokaty. Ile wyniosą odsetki za 3 mies. przed potrąceniem podatku?
+A: 122 zł
+B: 7122 zł
+C: 490 zł
+D: 244 zł
+POPRAWNA: A
+@KONIEC
+@WERSJA 6
+Na lokatę wpłacono 8000 zł. Oprocentowanie wynosi 3% w skali roku. Bank nalicza odsetki proporcjonalnie do liczby miesięcy, jednorazowo na koniec lokaty. Ile wyniosą odsetki za 9 mies. przed potrąceniem podatku?
+A: 8180 zł
+B: 180 zł
+C: 240 zł
+D: 360 zł
+POPRAWNA: B
+@KONIEC
+@WERSJA 7
+Na lokatę wpłacono 9000 zł. Oprocentowanie wynosi 4% w skali roku. Bank nalicza odsetki proporcjonalnie do liczby miesięcy, jednorazowo na koniec lokaty. Ile wyniosą odsetki za 6 mies. przed potrąceniem podatku?
+A: 9180 zł
+B: 180 zł
+C: 360 zł
+D: 90 zł
+POPRAWNA: B
+@KONIEC
+@WERSJA 8
+Na lokatę wpłacono 10000 zł. Oprocentowanie wynosi 5% w skali roku. Bank nalicza odsetki proporcjonalnie do liczby miesięcy, jednorazowo na koniec lokaty. Ile wyniosą odsetki za 3 mies. przed potrąceniem podatku?
+A: 10125 zł
+B: 500 zł
+C: 250 zł
+D: 125 zł
+POPRAWNA: D
+@KONIEC
+@WERSJA 9
+Na lokatę wpłacono 11000 zł. Oprocentowanie wynosi 6% w skali roku. Bank nalicza odsetki proporcjonalnie do liczby miesięcy, jednorazowo na koniec lokaty. Ile wyniosą odsetki za 9 mies. przed potrąceniem podatku?
+A: 495 zł
+B: 660 zł
+C: 11495 zł
+D: 990 zł
+POPRAWNA: A
+@KONIEC
+@WERSJA 10
+Na lokatę wpłacono 12000 zł. Oprocentowanie wynosi 7% w skali roku. Bank nalicza odsetki proporcjonalnie do liczby miesięcy, jednorazowo na koniec lokaty. Ile wyniosą odsetki za 6 mies. przed potrąceniem podatku?
+A: 12420 zł
+B: 210 zł
+C: 420 zł
+D: 840 zł
+POPRAWNA: C
+@KONIEC
+@KONIEC_ZADANIA
+@ZADANIE ABCD
+@WERSJA 1
+Cena brutto towaru wynosi 369 zł. Do ceny netto doliczono 23% VAT. Jaka jest cena netto?
+A: 69 zł
+B: 300 zł
+C: 438 zł
+D: 346 zł
+POPRAWNA: B
+@KONIEC
+@WERSJA 2
+Cena brutto towaru wynosi 432 zł. Do ceny netto doliczono 8% VAT. Jaka jest cena netto?
+A: 424 zł
+B: 400 zł
+C: 32 zł
+D: 464 zł
+POPRAWNA: B
+@KONIEC
+@WERSJA 3
+Cena brutto towaru wynosi 525 zł. Do ceny netto doliczono 5% VAT. Jaka jest cena netto?
+A: 500 zł
+B: 550 zł
+C: 520 zł
+D: 25 zł
+POPRAWNA: A
+@KONIEC
+@WERSJA 4
+Cena brutto towaru wynosi 738 zł. Do ceny netto doliczono 23% VAT. Jaka jest cena netto?
+A: 600 zł
+B: 715 zł
+C: 876 zł
+D: 138 zł
+POPRAWNA: A
+@KONIEC
+@WERSJA 5
+Cena brutto towaru wynosi 756 zł. Do ceny netto doliczono 8% VAT. Jaka jest cena netto?
+A: 748 zł
+B: 812 zł
+C: 700 zł
+D: 56 zł
+POPRAWNA: C
+@KONIEC
+@WERSJA 6
+Cena brutto towaru wynosi 840 zł. Do ceny netto doliczono 5% VAT. Jaka jest cena netto?
+A: 835 zł
+B: 40 zł
+C: 880 zł
+D: 800 zł
+POPRAWNA: D
+@KONIEC
+@WERSJA 7
+Cena brutto towaru wynosi 1107 zł. Do ceny netto doliczono 23% VAT. Jaka jest cena netto?
+A: 1314 zł
+B: 900 zł
+C: 207 zł
+D: 1084 zł
+POPRAWNA: B
+@KONIEC
+@WERSJA 8
+Cena brutto towaru wynosi 1080 zł. Do ceny netto doliczono 8% VAT. Jaka jest cena netto?
+A: 1072 zł
+B: 80 zł
+C: 1000 zł
+D: 1160 zł
+POPRAWNA: C
+@KONIEC
+@WERSJA 9
+Cena brutto towaru wynosi 1155 zł. Do ceny netto doliczono 5% VAT. Jaka jest cena netto?
+A: 1100 zł
+B: 55 zł
+C: 1210 zł
+D: 1150 zł
+POPRAWNA: A
+@KONIEC
+@WERSJA 10
+Cena brutto towaru wynosi 1476 zł. Do ceny netto doliczono 23% VAT. Jaka jest cena netto?
+A: 276 zł
+B: 1453 zł
+C: 1200 zł
+D: 1752 zł
+POPRAWNA: C
+@KONIEC
+@KONIEC_ZADANIA
+@ZADANIE ABCD
+@WERSJA 1
+W maju biblioteka wypożyczyła 60 książek, a w czerwcu 51 książek. O ile procent mniej książek wypożyczyła w czerwcu niż w maju?
+A: 85%
+B: 115%
+C: 20%
+D: 15%
+POPRAWNA: D
+@KONIEC
+@WERSJA 2
+W maju biblioteka wypożyczyła 80 książek, a w czerwcu 60 książek. O ile procent mniej książek wypożyczyła w czerwcu niż w maju?
+A: 125%
+B: 25%
+C: 75%
+D: 30%
+POPRAWNA: B
+@KONIEC
+@WERSJA 3
+W maju biblioteka wypożyczyła 100 książek, a w czerwcu 65 książek. O ile procent mniej książek wypożyczyła w czerwcu niż w maju?
+A: 40%
+B: 135%
+C: 35%
+D: 65%
+POPRAWNA: C
+@KONIEC
+@WERSJA 4
+W maju biblioteka wypożyczyła 120 książek, a w czerwcu 96 książek. O ile procent mniej książek wypożyczyła w czerwcu niż w maju?
+A: 120%
+B: 25%
+C: 80%
+D: 20%
+POPRAWNA: D
+@KONIEC
+@WERSJA 5
+W maju biblioteka wypożyczyła 140 książek, a w czerwcu 77 książek. O ile procent mniej książek wypożyczyła w czerwcu niż w maju?
+A: 45%
+B: 50%
+C: 55%
+D: 145%
+POPRAWNA: A
+@KONIEC
+@WERSJA 6
+W maju biblioteka wypożyczyła 160 książek, a w czerwcu 112 książek. O ile procent mniej książek wypożyczyła w czerwcu niż w maju?
+A: 35%
+B: 70%
+C: 30%
+D: 130%
+POPRAWNA: C
+@KONIEC
+@WERSJA 7
+W maju biblioteka wypożyczyła 180 książek, a w czerwcu 81 książek. O ile procent mniej książek wypożyczyła w czerwcu niż w maju?
+A: 45%
+B: 60%
+C: 155%
+D: 55%
+POPRAWNA: D
+@KONIEC
+@WERSJA 8
+W maju biblioteka wypożyczyła 200 książek, a w czerwcu 120 książek. O ile procent mniej książek wypożyczyła w czerwcu niż w maju?
+A: 45%
+B: 40%
+C: 140%
+D: 60%
+POPRAWNA: B
+@KONIEC
+@WERSJA 9
+W maju biblioteka wypożyczyła 220 książek, a w czerwcu 77 książek. O ile procent mniej książek wypożyczyła w czerwcu niż w maju?
+A: 70%
+B: 35%
+C: 165%
+D: 65%
+POPRAWNA: D
+@KONIEC
+@WERSJA 10
+W maju biblioteka wypożyczyła 240 książek, a w czerwcu 96 książek. O ile procent mniej książek wypożyczyła w czerwcu niż w maju?
+A: 40%
+B: 160%
+C: 65%
+D: 60%
+POPRAWNA: D
+@KONIEC
+@KONIEC_ZADANIA
+@ZADANIE PF
+@WERSJA 1
+Rower kosztował 1200 zł. Cenę podwyższono o 10%, a następnie nową cenę obniżono o 10%. Oceń prawdziwość zdań.
+1: Po podwyżce rower kosztował 1210 zł. | F
+2: Po obu zmianach rower kosztował 1188 zł. | P
+POPRAWNA: FP
+@KONIEC
+@WERSJA 2
+Rower kosztował 1600 zł. Cenę podwyższono o 15%, a następnie nową cenę obniżono o 15%. Oceń prawdziwość zdań.
+1: Po podwyżce rower kosztował 1840 zł. | P
+2: Po obu zmianach rower kosztował 1564 zł. | P
+POPRAWNA: PP
+@KONIEC
+@WERSJA 3
+Rower kosztował 2000 zł. Cenę podwyższono o 20%, a następnie nową cenę obniżono o 20%. Oceń prawdziwość zdań.
+1: Po podwyżce rower kosztował 2020 zł. | F
+2: Po obu zmianach rower kosztował 2000 zł. | F
+POPRAWNA: FF
+@KONIEC
+@WERSJA 4
+Rower kosztował 2400 zł. Cenę podwyższono o 25%, a następnie nową cenę obniżono o 25%. Oceń prawdziwość zdań.
+1: Po podwyżce rower kosztował 3000 zł. | P
+2: Po obu zmianach rower kosztował 2400 zł. | F
+POPRAWNA: PF
+@KONIEC
+@WERSJA 5
+Rower kosztował 2800 zł. Cenę podwyższono o 10%, a następnie nową cenę obniżono o 10%. Oceń prawdziwość zdań.
+1: Po podwyżce rower kosztował 2810 zł. | F
+2: Po obu zmianach rower kosztował 2772 zł. | P
+POPRAWNA: FP
+@KONIEC
+@WERSJA 6
+Rower kosztował 3200 zł. Cenę podwyższono o 15%, a następnie nową cenę obniżono o 15%. Oceń prawdziwość zdań.
+1: Po podwyżce rower kosztował 3680 zł. | P
+2: Po obu zmianach rower kosztował 3128 zł. | P
+POPRAWNA: PP
+@KONIEC
+@WERSJA 7
+Rower kosztował 3600 zł. Cenę podwyższono o 20%, a następnie nową cenę obniżono o 20%. Oceń prawdziwość zdań.
+1: Po podwyżce rower kosztował 3620 zł. | F
+2: Po obu zmianach rower kosztował 3600 zł. | F
+POPRAWNA: FF
+@KONIEC
+@WERSJA 8
+Rower kosztował 4000 zł. Cenę podwyższono o 25%, a następnie nową cenę obniżono o 25%. Oceń prawdziwość zdań.
+1: Po podwyżce rower kosztował 5000 zł. | P
+2: Po obu zmianach rower kosztował 4000 zł. | F
+POPRAWNA: PF
+@KONIEC
+@WERSJA 9
+Rower kosztował 4400 zł. Cenę podwyższono o 10%, a następnie nową cenę obniżono o 10%. Oceń prawdziwość zdań.
+1: Po podwyżce rower kosztował 4410 zł. | F
+2: Po obu zmianach rower kosztował 4356 zł. | P
+POPRAWNA: FP
+@KONIEC
+@WERSJA 10
+Rower kosztował 4800 zł. Cenę podwyższono o 15%, a następnie nową cenę obniżono o 15%. Oceń prawdziwość zdań.
+1: Po podwyżce rower kosztował 5520 zł. | P
+2: Po obu zmianach rower kosztował 4692 zł. | P
+POPRAWNA: PP
+@KONIEC
+@KONIEC_ZADANIA
+@ZADANIE PF
+@WERSJA 1
+Bank naliczył 300 zł odsetek od lokaty. Od odsetek potrącił 19% podatku. Oceń prawdziwość zdań.
+1: Bank potrącił 60 zł podatku. | F
+2: Zysk po potrąceniu podatku przekroczył 240 zł. | P
+POPRAWNA: FP
+@KONIEC
+@WERSJA 2
+Bank naliczył 400 zł odsetek od lokaty. Od odsetek potrącił 19% podatku. Oceń prawdziwość zdań.
+1: Bank potrącił 80 zł podatku. | F
+2: Zysk po potrąceniu podatku przekroczył 328 zł. | F
+POPRAWNA: FF
+@KONIEC
+@WERSJA 3
+Bank naliczył 500 zł odsetek od lokaty. Od odsetek potrącił 19% podatku. Oceń prawdziwość zdań.
+1: Bank potrącił 95 zł podatku. | P
+2: Zysk po potrąceniu podatku przekroczył 400 zł. | P
+POPRAWNA: PP
+@KONIEC
+@WERSJA 4
+Bank naliczył 600 zł odsetek od lokaty. Od odsetek potrącił 19% podatku. Oceń prawdziwość zdań.
+1: Bank potrącił 114 zł podatku. | P
+2: Zysk po potrąceniu podatku przekroczył 492 zł. | F
+POPRAWNA: PF
+@KONIEC
+@WERSJA 5
+Bank naliczył 700 zł odsetek od lokaty. Od odsetek potrącił 19% podatku. Oceń prawdziwość zdań.
+1: Bank potrącił 140 zł podatku. | F
+2: Zysk po potrąceniu podatku przekroczył 560 zł. | P
+POPRAWNA: FP
+@KONIEC
+@WERSJA 6
+Bank naliczył 800 zł odsetek od lokaty. Od odsetek potrącił 19% podatku. Oceń prawdziwość zdań.
+1: Bank potrącił 160 zł podatku. | F
+2: Zysk po potrąceniu podatku przekroczył 656 zł. | F
+POPRAWNA: FF
+@KONIEC
+@WERSJA 7
+Bank naliczył 900 zł odsetek od lokaty. Od odsetek potrącił 19% podatku. Oceń prawdziwość zdań.
+1: Bank potrącił 171 zł podatku. | P
+2: Zysk po potrąceniu podatku przekroczył 720 zł. | P
+POPRAWNA: PP
+@KONIEC
+@WERSJA 8
+Bank naliczył 1000 zł odsetek od lokaty. Od odsetek potrącił 19% podatku. Oceń prawdziwość zdań.
+1: Bank potrącił 190 zł podatku. | P
+2: Zysk po potrąceniu podatku przekroczył 820 zł. | F
+POPRAWNA: PF
+@KONIEC
+@WERSJA 9
+Bank naliczył 1100 zł odsetek od lokaty. Od odsetek potrącił 19% podatku. Oceń prawdziwość zdań.
+1: Bank potrącił 220 zł podatku. | F
+2: Zysk po potrąceniu podatku przekroczył 880 zł. | P
+POPRAWNA: FP
+@KONIEC
+@WERSJA 10
+Bank naliczył 1200 zł odsetek od lokaty. Od odsetek potrącił 19% podatku. Oceń prawdziwość zdań.
+1: Bank potrącił 240 zł podatku. | F
+2: Zysk po potrąceniu podatku przekroczył 984 zł. | F
+POPRAWNA: FF
+@KONIEC
+@KONIEC_ZADANIA
+@ZADANIE LUKI
+@WERSJA 1
+Cena netto jednego krzesła wynosi 300 zł. Stawka VAT wynosi 8%. Uzupełnij oba zdania.
+---
+Kwota VAT za jedno krzesło wynosi [[AB]].
+---
+Za dwa krzesła trzeba zapłacić łącznie [[CD]] brutto.
+A: 24 zł
+B: 8 zł
+C: 648 zł
+D: 624 zł
+POPRAWNA: AC
+@KONIEC
+@WERSJA 2
+Cena netto jednego krzesła wynosi 400 zł. Stawka VAT wynosi 23%. Uzupełnij oba zdania.
+---
+Kwota VAT za jedno krzesło wynosi [[AB]].
+---
+Za dwa krzesła trzeba zapłacić łącznie [[CD]] brutto.
+A: 23 zł
+B: 92 zł
+C: 892 zł
+D: 984 zł
+POPRAWNA: BD
+@KONIEC
+@WERSJA 3
+Cena netto jednego krzesła wynosi 500 zł. Stawka VAT wynosi 5%. Uzupełnij oba zdania.
+---
+Kwota VAT za jedno krzesło wynosi [[AB]].
+---
+Za dwa krzesła trzeba zapłacić łącznie [[CD]] brutto.
+A: 5 zł
+B: 25 zł
+C: 1050 zł
+D: 1025 zł
+POPRAWNA: BC
+@KONIEC
+@WERSJA 4
+Cena netto jednego krzesła wynosi 600 zł. Stawka VAT wynosi 8%. Uzupełnij oba zdania.
+---
+Kwota VAT za jedno krzesło wynosi [[AB]].
+---
+Za dwa krzesła trzeba zapłacić łącznie [[CD]] brutto.
+A: 8 zł
+B: 48 zł
+C: 1296 zł
+D: 1248 zł
+POPRAWNA: BC
+@KONIEC
+@WERSJA 5
+Cena netto jednego krzesła wynosi 700 zł. Stawka VAT wynosi 23%. Uzupełnij oba zdania.
+---
+Kwota VAT za jedno krzesło wynosi [[AB]].
+---
+Za dwa krzesła trzeba zapłacić łącznie [[CD]] brutto.
+A: 23 zł
+B: 161 zł
+C: 1722 zł
+D: 1561 zł
+POPRAWNA: BC
+@KONIEC
+@WERSJA 6
+Cena netto jednego krzesła wynosi 800 zł. Stawka VAT wynosi 5%. Uzupełnij oba zdania.
+---
+Kwota VAT za jedno krzesło wynosi [[AB]].
+---
+Za dwa krzesła trzeba zapłacić łącznie [[CD]] brutto.
+A: 40 zł
+B: 5 zł
+C: 1640 zł
+D: 1680 zł
+POPRAWNA: AD
+@KONIEC
+@WERSJA 7
+Cena netto jednego krzesła wynosi 900 zł. Stawka VAT wynosi 8%. Uzupełnij oba zdania.
+---
+Kwota VAT za jedno krzesło wynosi [[AB]].
+---
+Za dwa krzesła trzeba zapłacić łącznie [[CD]] brutto.
+A: 8 zł
+B: 72 zł
+C: 1872 zł
+D: 1944 zł
+POPRAWNA: BD
+@KONIEC
+@WERSJA 8
+Cena netto jednego krzesła wynosi 1000 zł. Stawka VAT wynosi 23%. Uzupełnij oba zdania.
+---
+Kwota VAT za jedno krzesło wynosi [[AB]].
+---
+Za dwa krzesła trzeba zapłacić łącznie [[CD]] brutto.
+A: 230 zł
+B: 23 zł
+C: 2460 zł
+D: 2230 zł
+POPRAWNA: AC
+@KONIEC
+@WERSJA 9
+Cena netto jednego krzesła wynosi 1100 zł. Stawka VAT wynosi 5%. Uzupełnij oba zdania.
+---
+Kwota VAT za jedno krzesło wynosi [[AB]].
+---
+Za dwa krzesła trzeba zapłacić łącznie [[CD]] brutto.
+A: 5 zł
+B: 55 zł
+C: 2255 zł
+D: 2310 zł
+POPRAWNA: BD
+@KONIEC
+@WERSJA 10
+Cena netto jednego krzesła wynosi 1200 zł. Stawka VAT wynosi 8%. Uzupełnij oba zdania.
+---
+Kwota VAT za jedno krzesło wynosi [[AB]].
+---
+Za dwa krzesła trzeba zapłacić łącznie [[CD]] brutto.
+A: 8 zł
+B: 96 zł
+C: 2496 zł
+D: 2592 zł
+POPRAWNA: BD
+@KONIEC
+@KONIEC_ZADANIA
+@ZADANIE LUKI
+@WERSJA 1
+Ola zdobyła 12 punktów, a Janek 15 punktów. Uzupełnij oba zdania.
+---
+Janek zdobył o [[AB]] więcej punktów niż Ola.
+---
+Ola zdobyła o [[CD]] mniej punktów niż Janek.
+A: 25%
+B: 20%
+C: 20%
+D: 25%
+POPRAWNA: AC
+@KONIEC
+@WERSJA 2
+Ola zdobyła 8 punktów, a Janek 12 punktów. Uzupełnij oba zdania.
+---
+Janek zdobył o [[AB]] więcej punktów niż Ola.
+---
+Ola zdobyła o [[CD]] mniej punktów niż Janek.
+A: 33⅓%
+B: 50%
+C: 50%
+D: 33⅓%
+POPRAWNA: BD
+@KONIEC
+@WERSJA 3
+Ola zdobyła 5 punktów, a Janek 10 punktów. Uzupełnij oba zdania.
+---
+Janek zdobył o [[AB]] więcej punktów niż Ola.
+---
+Ola zdobyła o [[CD]] mniej punktów niż Janek.
+A: 50%
+B: 100%
+C: 100%
+D: 50%
+POPRAWNA: BD
+@KONIEC
+@WERSJA 4
+Ola zdobyła 18 punktów, a Janek 24 punktów. Uzupełnij oba zdania.
+---
+Janek zdobył o [[AB]] więcej punktów niż Ola.
+---
+Ola zdobyła o [[CD]] mniej punktów niż Janek.
+A: 33⅓%
+B: 25%
+C: 25%
+D: 33⅓%
+POPRAWNA: AC
+@KONIEC
+@WERSJA 5
+Ola zdobyła 21 punktów, a Janek 35 punktów. Uzupełnij oba zdania.
+---
+Janek zdobył o [[AB]] więcej punktów niż Ola.
+---
+Ola zdobyła o [[CD]] mniej punktów niż Janek.
+A: 40%
+B: 66⅔%
+C: 40%
+D: 66⅔%
+POPRAWNA: BC
+@KONIEC
+@WERSJA 6
+Ola zdobyła 32 punktów, a Janek 40 punktów. Uzupełnij oba zdania.
+---
+Janek zdobył o [[AB]] więcej punktów niż Ola.
+---
+Ola zdobyła o [[CD]] mniej punktów niż Janek.
+A: 20%
+B: 25%
+C: 25%
+D: 20%
+POPRAWNA: BD
+@KONIEC
+@WERSJA 7
+Ola zdobyła 18 punktów, a Janek 27 punktów. Uzupełnij oba zdania.
+---
+Janek zdobył o [[AB]] więcej punktów niż Ola.
+---
+Ola zdobyła o [[CD]] mniej punktów niż Janek.
+A: 50%
+B: 33⅓%
+C: 33⅓%
+D: 50%
+POPRAWNA: AC
+@KONIEC
+@WERSJA 8
+Ola zdobyła 10 punktów, a Janek 20 punktów. Uzupełnij oba zdania.
+---
+Janek zdobył o [[AB]] więcej punktów niż Ola.
+---
+Ola zdobyła o [[CD]] mniej punktów niż Janek.
+A: 100%
+B: 50%
+C: 100%
+D: 50%
+POPRAWNA: AD
+@KONIEC
+@WERSJA 9
+Ola zdobyła 33 punktów, a Janek 44 punktów. Uzupełnij oba zdania.
+---
+Janek zdobył o [[AB]] więcej punktów niż Ola.
+---
+Ola zdobyła o [[CD]] mniej punktów niż Janek.
+A: 25%
+B: 33⅓%
+C: 33⅓%
+D: 25%
+POPRAWNA: BD
+@KONIEC
+@WERSJA 10
+Ola zdobyła 36 punktów, a Janek 60 punktów. Uzupełnij oba zdania.
+---
+Janek zdobył o [[AB]] więcej punktów niż Ola.
+---
+Ola zdobyła o [[CD]] mniej punktów niż Janek.
+A: 66⅔%
+B: 40%
+C: 66⅔%
+D: 40%
+POPRAWNA: AD
+@KONIEC
+@KONIEC_ZADANIA
+@ZADANIE UZ
+@WERSJA 1
+W dwóch sklepach kurtka kosztowała początkowo 300 zł. Sklep I obniżył cenę o 10%, a potem o 20% nowej ceny. Sklep II zastosował jedną obniżkę o 30%. Czy po obniżkach kurtka jest tańsza w sklepie I? Wybierz odpowiedź i jej uzasadnienie.
+A: Nie
+B: Tak
+1: Łączna obniżka w sklepie I wynosi 30% ceny początkowej.
+2: Łączna obniżka w sklepie I wynosi 28% ceny początkowej.
+3: Łączna obniżka w sklepie I wynosi 2% ceny początkowej.
+POPRAWNA: A2
+@KONIEC
+@WERSJA 2
+W dwóch sklepach kurtka kosztowała początkowo 400 zł. Sklep I obniżył cenę o 15%, a potem o 25% nowej ceny. Sklep II zastosował jedną obniżkę o 35%. Czy po obniżkach kurtka jest tańsza w sklepie I? Wybierz odpowiedź i jej uzasadnienie.
+A: Tak
+B: Nie
+1: Łączna obniżka w sklepie I wynosi 36,25% ceny początkowej.
+2: Łączna obniżka w sklepie I wynosi 40% ceny początkowej.
+3: Łączna obniżka w sklepie I wynosi 3,75% ceny początkowej.
+POPRAWNA: A1
+@KONIEC
+@WERSJA 3
+W dwóch sklepach kurtka kosztowała początkowo 500 zł. Sklep I obniżył cenę o 20%, a potem o 30% nowej ceny. Sklep II zastosował jedną obniżkę o 46%. Czy po obniżkach kurtka jest tańsza w sklepie I? Wybierz odpowiedź i jej uzasadnienie.
+A: Tak
+B: Nie
+1: Łączna obniżka w sklepie I wynosi 6% ceny początkowej.
+2: Łączna obniżka w sklepie I wynosi 44% ceny początkowej.
+3: Łączna obniżka w sklepie I wynosi 50% ceny początkowej.
+POPRAWNA: B2
+@KONIEC
+@WERSJA 4
+W dwóch sklepach kurtka kosztowała początkowo 600 zł. Sklep I obniżył cenę o 25%, a potem o 35% nowej ceny. Sklep II zastosował jedną obniżkę o 50%. Czy po obniżkach kurtka jest tańsza w sklepie I? Wybierz odpowiedź i jej uzasadnienie.
+A: Tak
+B: Nie
+1: Łączna obniżka w sklepie I wynosi 8,75% ceny początkowej.
+2: Łączna obniżka w sklepie I wynosi 51,25% ceny początkowej.
+3: Łączna obniżka w sklepie I wynosi 60% ceny początkowej.
+POPRAWNA: A2
+@KONIEC
+@WERSJA 5
+W dwóch sklepach kurtka kosztowała początkowo 700 zł. Sklep I obniżył cenę o 10%, a potem o 20% nowej ceny. Sklep II zastosował jedną obniżkę o 30%. Czy po obniżkach kurtka jest tańsza w sklepie I? Wybierz odpowiedź i jej uzasadnienie.
+A: Nie
+B: Tak
+1: Łączna obniżka w sklepie I wynosi 2% ceny początkowej.
+2: Łączna obniżka w sklepie I wynosi 28% ceny początkowej.
+3: Łączna obniżka w sklepie I wynosi 30% ceny początkowej.
+POPRAWNA: A2
+@KONIEC
+@WERSJA 6
+W dwóch sklepach kurtka kosztowała początkowo 800 zł. Sklep I obniżył cenę o 15%, a potem o 25% nowej ceny. Sklep II zastosował jedną obniżkę o 35%. Czy po obniżkach kurtka jest tańsza w sklepie I? Wybierz odpowiedź i jej uzasadnienie.
+A: Nie
+B: Tak
+1: Łączna obniżka w sklepie I wynosi 3,75% ceny początkowej.
+2: Łączna obniżka w sklepie I wynosi 40% ceny początkowej.
+3: Łączna obniżka w sklepie I wynosi 36,25% ceny początkowej.
+POPRAWNA: B3
+@KONIEC
+@WERSJA 7
+W dwóch sklepach kurtka kosztowała początkowo 900 zł. Sklep I obniżył cenę o 20%, a potem o 30% nowej ceny. Sklep II zastosował jedną obniżkę o 46%. Czy po obniżkach kurtka jest tańsza w sklepie I? Wybierz odpowiedź i jej uzasadnienie.
+A: Nie
+B: Tak
+1: Łączna obniżka w sklepie I wynosi 6% ceny początkowej.
+2: Łączna obniżka w sklepie I wynosi 44% ceny początkowej.
+3: Łączna obniżka w sklepie I wynosi 50% ceny początkowej.
+POPRAWNA: A2
+@KONIEC
+@WERSJA 8
+W dwóch sklepach kurtka kosztowała początkowo 1000 zł. Sklep I obniżył cenę o 25%, a potem o 35% nowej ceny. Sklep II zastosował jedną obniżkę o 50%. Czy po obniżkach kurtka jest tańsza w sklepie I? Wybierz odpowiedź i jej uzasadnienie.
+A: Nie
+B: Tak
+1: Łączna obniżka w sklepie I wynosi 60% ceny początkowej.
+2: Łączna obniżka w sklepie I wynosi 8,75% ceny początkowej.
+3: Łączna obniżka w sklepie I wynosi 51,25% ceny początkowej.
+POPRAWNA: B3
+@KONIEC
+@WERSJA 9
+W dwóch sklepach kurtka kosztowała początkowo 1100 zł. Sklep I obniżył cenę o 10%, a potem o 20% nowej ceny. Sklep II zastosował jedną obniżkę o 30%. Czy po obniżkach kurtka jest tańsza w sklepie I? Wybierz odpowiedź i jej uzasadnienie.
+A: Nie
+B: Tak
+1: Łączna obniżka w sklepie I wynosi 28% ceny początkowej.
+2: Łączna obniżka w sklepie I wynosi 2% ceny początkowej.
+3: Łączna obniżka w sklepie I wynosi 30% ceny początkowej.
+POPRAWNA: A1
+@KONIEC
+@WERSJA 10
+W dwóch sklepach kurtka kosztowała początkowo 1200 zł. Sklep I obniżył cenę o 15%, a potem o 25% nowej ceny. Sklep II zastosował jedną obniżkę o 35%. Czy po obniżkach kurtka jest tańsza w sklepie I? Wybierz odpowiedź i jej uzasadnienie.
+A: Tak
+B: Nie
+1: Łączna obniżka w sklepie I wynosi 40% ceny początkowej.
+2: Łączna obniżka w sklepie I wynosi 3,75% ceny początkowej.
+3: Łączna obniżka w sklepie I wynosi 36,25% ceny początkowej.
+POPRAWNA: A3
+@KONIEC
+@KONIEC_ZADANIA
